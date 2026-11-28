@@ -359,7 +359,7 @@ def reiniciar_juego():
 
 **Resultado:**
 
-![prototipo2](prototipo2.png)
+![prototipo2](ImagenPrototipo2.png)
 
 ---
 
